@@ -4,3 +4,5 @@ Welcome to the test-public wiki!
 #Titre
 
 Rajout de texte
+
+[[hello hello]]
